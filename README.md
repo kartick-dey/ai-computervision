@@ -21,11 +21,21 @@ python -m pip install -r requirements.txt
 
 On Windows, activate the environment with `.venv\Scripts\activate`.
 
-Create a `.env` file in the project directory:
+Copy the example file and replace the placeholders with your resource details:
+
+```bash
+cp .env.example .env
+```
+
+The examples load configuration from `.env` when they start. The local `.env`
+file is ignored by Git; `.env.example` contains placeholders and is safe to
+commit.
+
+The `.env` settings are:
 
 ```dotenv
-FOUNDRY_KEY=your-api-key
-ENDPOINT=https://your-resource.openai.azure.com
+FOUNDRY_KEY=replace-with-your-api-key
+ENDPOINT=https://your-resource.openai.azure.com/openai/v1
 MODEL_NAME=your-model-deployment
 VIDEO_MODEL=sora-2
 ```
